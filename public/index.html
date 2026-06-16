@@ -1,0 +1,57 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="video-container" id="myVideoContainer">
+            <video id="myVideo" width="600" autoplay controls>
+                
+            </video>
+        </div>
+
+        <div class="video-container" id="otherUserContainer">
+            <p>
+                Demo only. Once WebRTC connection established, you just take other users stream and display it here.
+            </p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>WebRTC Call</title>
+</head>
+
+<body>
+
+    <h2>WebRTC Video Call</h2>
+
+    <input type="text" id="roomId" placeholder="Room ID" />
+
+    <button id="joinBtn">
+        Join Room
+    </button>
+
+    <br><br>
+
+    <video id="localVideo" autoplay playsinline muted></video>
+
+    <video id="remoteVideo" autoplay playsinline></video>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
